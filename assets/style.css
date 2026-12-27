@@ -83,6 +83,36 @@ body[data-channel="bokji"]   { --brand: #4771a8; --brand-soft: #e3ecf7; --brand-
 @media (prefers-color-scheme: dark) { .btn.primary { color: #1b130f; } }
 .btn .ic { width: 18px; height: 18px; flex: 0 0 auto; }
 
+/* 추천 앱 배너 */
+.promo {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px;
+  margin: 0 0 4px; padding: 16px;
+  border-radius: var(--radius);
+  background: var(--surface); border: 1px solid var(--brand);
+  box-shadow: var(--shadow);
+  text-decoration: none; color: var(--text);
+  transition: transform .12s ease, border-color .12s ease;
+}
+.promo:hover { border-color: var(--brand-ink); }
+.promo:active { transform: scale(.99); }
+.promo-icon {
+  flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; border-radius: 12px;
+  background: var(--brand-soft); color: var(--brand-ink);
+}
+.promo-icon svg { width: 22px; height: 22px; }
+.promo-text { flex: 1 1 170px; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.promo-title { font-size: 17px; font-weight: 800; line-height: 1.35; letter-spacing: -.01em; }
+.promo-sub { font-size: 13.5px; line-height: 1.45; color: var(--muted); }
+.promo-go {
+  flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 40px; padding: 8px 14px; border-radius: 10px;
+  background: var(--brand); color: #fff;
+  font-size: 14px; font-weight: 700; white-space: nowrap;
+}
+@media (prefers-color-scheme: dark) { .promo-go { color: #1b130f; } }
+@media (max-width: 440px) { .promo-go { flex: 1 0 100%; } }
+
 /* 섹션 */
 .section { margin-top: 26px; }
 .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 0 2px 10px; }
