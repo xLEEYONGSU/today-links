@@ -65,6 +65,13 @@ body[data-channel="bokji"]   { --brand: #4771a8; --brand-soft: #e3ecf7; --brand-
 }
 
 .hero { padding: 4px 0 18px; }
+
+/* 대가성 문구 — 멀티링크 최상단 고지 (네이버 규칙) */
+.disclosure-top {
+  margin: 0 0 16px; padding: 10px 14px; border-radius: 10px;
+  background: var(--brand-soft); color: var(--text); border: 1px solid var(--line);
+  font-size: 13px; font-weight: 600; line-height: 1.5;
+}
 .hero h1 { margin: 10px 0 6px; font-size: 28px; line-height: 1.25; letter-spacing: -.02em; }
 .hero p { margin: 0; color: var(--muted); font-size: 15px; }
 
